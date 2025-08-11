@@ -1,0 +1,7 @@
+<<<<<<< SEARCH
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fffe3328-1468-4269-b8e0-9ba038cb649b.png" alt="شعار هابي سكين دائري باللون الوردي مع رسمة ورقة نبات" class="w-12 h-12">
+                    <h1 class="text-2xl font-bold text-pink-600">هابي سكين</h1>
+=======
+                    <img src="https://placehold.co/100x100?text=Skin+Care+Logo" alt="شعار سكين كير دائري" class="w-12 h-12">
+                    <h1 class="text-2xl font-bold text-pink-600">سكين كير</h1>
+>>>>>>> REPLACE
